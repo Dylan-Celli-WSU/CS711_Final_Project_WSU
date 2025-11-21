@@ -38,10 +38,6 @@ export default function SubmitForm() {
     setMaxPrice('');
   }
 
-  const isNumber = (value: string) => {
-    return !isNaN(parseInt(value));
-  }
-
   return (
     <Box component="form"
       sx={{ flexGrow: 1 }}
@@ -60,16 +56,8 @@ export default function SubmitForm() {
                 onChange={(e) => setWarehouseCity(e.target.value)} />
             </Stack>
           </Grid>
-          {/* Two-column layout: left column = min-price + min-quantity, right column = max-price + max-quantity */}
-          <Box
-            sx={{
-              display: 'grid',
-              gap: 2,
-              gridTemplateColumns: { xs: '1fr', md: '1fr 1fr' },
-              alignItems: 'start',
-            }}
-          >
-            <Box>
+          <Grid size={{ xs: 12, md: 12 }} direction='row'container>
+            <Grid size={{ xs: 6, md: 6 }} >
               <Stack spacing={2}>
                 <TextField
                   id="max-price"
@@ -90,9 +78,8 @@ export default function SubmitForm() {
                   onChange={(e) => setMaxQuality(e.target.value)}
                 />
               </Stack>
-            </Box>
-
-            <Box>
+            </Grid>
+            <Grid size={{ xs: 6, md: 6 }} >
               <Stack spacing={2}>
                 <TextField
                   id="min-price"
@@ -113,12 +100,10 @@ export default function SubmitForm() {
                   onChange={(e) => setMinQuality(e.target.value)}
                 />
               </Stack>
-            </Box>
-
-            
-          </Box>
-          <Grid size={{ xs: 6, md: 8 }}>
-            <Stack direction="row" spacing={2}>
+            </Grid>
+          </Grid>
+          <Grid size={{ xs: 12, md: 12 }}>
+            <Stack direction="row" spacing={2} justifyContent='center' display='flex'>
               <Button variant="contained" type="button" onClick={onClearForm}>Clear Form</Button>
               <Button variant="contained" type="submit">Search Products</Button>
             </Stack>

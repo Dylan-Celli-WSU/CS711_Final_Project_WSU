@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import './App.css'
 import CompleteForm from './components/CompleteForm/CompleteForm.tsx'
 
