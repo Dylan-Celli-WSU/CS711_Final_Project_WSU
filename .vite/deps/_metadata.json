@@ -2,7 +2,105 @@
   "hash": "90da7a26",
   "configHash": "30c88ea8",
   "lockfileHash": "28ac3b61",
-  "browserHash": "223fe305",
-  "optimized": {},
-  "chunks": {}
+  "browserHash": "0928450b",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "cd497980",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "48fd5db1",
+      "needsInterop": true
+    },
+    "@mui/material/Box": {
+      "src": "../../node_modules/@mui/material/esm/Box/index.js",
+      "file": "@mui_material_Box.js",
+      "fileHash": "50e2b47c",
+      "needsInterop": false
+    },
+    "@mui/material/Grid": {
+      "src": "../../node_modules/@mui/material/esm/Grid/index.js",
+      "file": "@mui_material_Grid.js",
+      "fileHash": "7a4a01de",
+      "needsInterop": false
+    },
+    "@mui/material/Button": {
+      "src": "../../node_modules/@mui/material/esm/Button/index.js",
+      "file": "@mui_material_Button.js",
+      "fileHash": "53fbfdc5",
+      "needsInterop": false
+    },
+    "@mui/material/TextField": {
+      "src": "../../node_modules/@mui/material/esm/TextField/index.js",
+      "file": "@mui_material_TextField.js",
+      "fileHash": "e9c735f5",
+      "needsInterop": false
+    },
+    "@mui/material/styles": {
+      "src": "../../node_modules/@mui/material/esm/styles/index.js",
+      "file": "@mui_material_styles.js",
+      "fileHash": "12d0bed8",
+      "needsInterop": false
+    },
+    "@mui/material/Paper": {
+      "src": "../../node_modules/@mui/material/esm/Paper/index.js",
+      "file": "@mui_material_Paper.js",
+      "fileHash": "f0d0e010",
+      "needsInterop": false
+    },
+    "@mui/material/Stack": {
+      "src": "../../node_modules/@mui/material/esm/Stack/index.js",
+      "file": "@mui_material_Stack.js",
+      "fileHash": "fc1c5979",
+      "needsInterop": false
+    },
+    "@mui/x-data-grid": {
+      "src": "../../node_modules/@mui/x-data-grid/esm/index.js",
+      "file": "@mui_x-data-grid.js",
+      "fileHash": "54ed361a",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-AECYKQFW": {
+      "file": "chunk-AECYKQFW.js"
+    },
+    "chunk-PYSR5ETG": {
+      "file": "chunk-PYSR5ETG.js"
+    },
+    "chunk-3XSBGWSR": {
+      "file": "chunk-3XSBGWSR.js"
+    },
+    "chunk-BYNWFHQF": {
+      "file": "chunk-BYNWFHQF.js"
+    },
+    "chunk-OS7O7KYK": {
+      "file": "chunk-OS7O7KYK.js"
+    },
+    "chunk-NUHZOPB7": {
+      "file": "chunk-NUHZOPB7.js"
+    },
+    "chunk-4DUNB62Q": {
+      "file": "chunk-4DUNB62Q.js"
+    },
+    "chunk-6PJGIUI5": {
+      "file": "chunk-6PJGIUI5.js"
+    },
+    "chunk-6DNRCCTT": {
+      "file": "chunk-6DNRCCTT.js"
+    },
+    "chunk-5N3FRZOC": {
+      "file": "chunk-5N3FRZOC.js"
+    },
+    "chunk-ORUTKBBA": {
+      "file": "chunk-ORUTKBBA.js"
+    },
+    "chunk-3PPUDOJL": {
+      "file": "chunk-3PPUDOJL.js"
+    }
+  }
 }

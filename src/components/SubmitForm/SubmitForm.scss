@@ -1,0 +1,17 @@
+.input-field {
+  /* Focused outline (fieldset) color + subtle glow */
+  & .MuiOutlinedInput-root.Mui-focused fieldset {
+    border-color: #5eda6a !important;
+    box-shadow: 0 0 0 4px rgba(94, 218, 106, 0.12);
+  }
+
+  /* Input background when the inner input is focused */
+  & .MuiOutlinedInput-input:focus {
+    background-color: rgba(94, 218, 106, 0.06);
+  }
+
+  /* Also apply a slightly different background to the whole control when focused */
+  & .MuiOutlinedInput-root.Mui-focused {
+    background-color: rgba(94, 218, 106, 0.03);
+  }
+}
